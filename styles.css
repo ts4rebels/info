@@ -5,6 +5,7 @@ a { color: #15c1ab; text-decoration: none; }
   a:hover { color: #ad9cea; }
 header { text-align: center; }
 .mt-0 { margin-top: 0; }
+.mt-3 { margin-top: 3rem; }
 .mb-0 { margin-bottom: 0; }
 .box { background-color: #2a2e3c; border: 1px solid #171717; padding: 1rem; border-radius: 6px; }
 section.faq h3.q { font-size: larger; font-weight: bold; background-color: #2a2e3c; display: inline-block; }
